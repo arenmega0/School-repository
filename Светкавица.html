@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html, body {
+    margin: 0;
+    height: 100%;
+}
+
+.page {
+    display: none;
+    width: 100vw;
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+    text-align: center;
+    padding-top: 50px;
+    box-sizing: border-box;
+}
+
+#Page1 {
+    display: block;
+    background-image: url(https://wallpapercave.com/wp/SKvwLNT.jpg);
+}
+
+#Page2 {
+    background-image: url(https://images.unsplash.com/photo-1511149755252-35875b273fd6?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTR8fGxpZ2h0bmluZ3xlbnwwfHwwfHx8MA==);
+}
+
+#Page3 {
+    background-color: #333;
+}
+
+a {
+    color: white;
+    margin: 0 10px;
+}
+</style>
+
+<script>
+function show(pageId) {
+    document.querySelectorAll('.page').forEach(page => {
+        page.style.display = 'none';
+    });
+
+    document.getElementById(pageId).style.display = 'block';
+    return false;
+}
+</script>
+</head>
+
+<body>
+
+<div id="Page1" class="page">
+    <h1>Първа снимка на светкавица</h1>
+    <a href="#" onclick="return show('Page2')">Покажи втора страница</a>
+    <a href="#" onclick="return show('Page3')">Покажи трета страница</a>
+</div>
+
+<div id="Page2" class="page">
+    <h1>Втора снимка на светкавица</h1>
+    <a href="#" onclick="return show('Page1')">Покажи първа страница</a>
+    <a href="#" onclick="return show('Page3')">Покажи трета страница</a>
+</div>
+
+<div id="Page3" class="page">
+    <h1>Светкавицата</h1>
+	<p style="font-size:30px; ">Светкавицата е природно явление, състоящо се от електростатични разряди, възникващи през атмосферата между две електрически заредени области. Едната или и двете области са в атмосферата, като втората област понякога се намира на земята. След светкавицата областите се неутрализират частично или изцяло електрически.
+<br>
+Светкавицата представлява почти мигновено освобождаване на енергия в мащаб, средно между 200 мегаджаула и 7 гигаджаула. Въздухът около светкавицата бързо се нагрява до температури от около 30 000 °C (54 000 °F). Има излъчване на електромагнитно излъчване в широк диапазон от дължини на вълните, някои видими като ярка светкавица. Светкавицата причинява и гръмотевици, звук от ударната вълна, която се развива, когато нагрятите газове в близост до разряда претърпят внезапно повишаване на налягането.
+<br>
+Най-често срещаното явление на мълния е известно като гръмотевична буря, въпреки че те могат да се случат и в други видове енергийни метеорологични системи, като вулканични изригвания. Светкавицата влияе върху глобалната атмосферна електрическа верига и атмосферната химия и е естествен източник на запалване при горски пожари. Световната метеорологична организация счита мълниите за съществена климатична променлива, а научното им изучаване се нарича фулминология. </p>
+    <a href="#" onclick="return show('Page1')">Покажи първа страница</a>
+    <a href="#" onclick="return show('Page2')">Покажи втора страница</a>
+</div>
+
+</body>
+</html>
